@@ -1,1 +1,1 @@
-clinic appointment system
+Appointment Booking: Patients can book appointments online.
