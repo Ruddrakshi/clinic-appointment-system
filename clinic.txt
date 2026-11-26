@@ -1,1 +1,8 @@
-Clinic Appointment System
+Clinic Appointment Booking System
+
+Feature: Doctor Schedule
+
+1. Doctors can view their daily schedule.
+2. Doctors can check available time slots.
+3. Doctors can update their availability.
+4. Doctors can manage patient appointments.
