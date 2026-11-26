@@ -1,1 +1,16 @@
-Appointment Booking: Patients can book appointments online.
+
+Clinic Appointment Booking System
+
+Feature 1: Appointment Booking
+
+1. Patients can book appointments.
+2. Patients can select a doctor.
+3. Patients can choose an appointment date.
+4. Patients can cancel appointments.
+
+Feature 2: Doctor Schedule
+
+1. Doctors can view their daily schedule.
+2. Doctors can check available time slots.
+3. Doctors can update their availability.
+4. Doctors can manage patient appointments.
